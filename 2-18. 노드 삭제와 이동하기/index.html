@@ -1,28 +1,37 @@
-<!DOCTYPE html>
+<!doctype html>
 <html>
-  <head>
-    <title>할 일 목록</title>
-    <style>
-      .block {
-        margin: 20px 0;
-        padding: 10px;
-        border-bottom: 1px solid #eee;
-      }
-    </style>
-  </head>
-  <body>
-    <!-- 1. 노드 삭제와 이동 예제 -->
-    <div class="block">
-      <h3>1. 할 일 목록</h3>
-      <h1>할 일 목록</h1>
-      <ul id="task-list">
-        <li>공부하기</li>
-        <li>운동하기</li>
-        <li>쇼핑하기</li>
-        <li>청소하기</li>
-      </ul>
-    </div>
+    <head>
+        <title>할 일 목록</title>
+        <style>
+            .block {
+                margin: 20px 0;
+                padding: 10px;
+                border-bottom: 1px solid #eee;
+            }
+        </style>
+    </head>
+    <body>
+        <!-- 1. 노드 삭제와 이동 예제 -->
+        <div class="block">
+            <h3>1. 할 일 목록</h3>
+            <h1>할 일 목록</h1>
+            <ul id="task-list">
+                <li>
+                    공부하기
+                    <button>삭제</button>
+                </li>
+                <li>운동하기</li>
+                <li>쇼핑하기</li>
+                <li>청소하기</li>
+            </ul>
+        </div>
 
-    <script src="index.js"></script>
-  </body>
+        <div class="block">
+            <input id="todo-input" />
+            <button id="add-btn">추가하기</button>
+            <ul id="todo-list"></ul>
+        </div>
+
+        <script src="index.js"></script>
+    </body>
 </html>
